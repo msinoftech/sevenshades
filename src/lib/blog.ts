@@ -772,6 +772,113 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    id: 6,
+    slug: "metallic-epoxy-coating-what-is-and-best-for-every-floor",
+    title: "Metallic Epoxy Coating: A Unique Finish for Every Floor",
+    excerpt: "Metallic epoxy flooring is a complete resin-floor system decorated with light-reflecting pigment that produces a lustrous, layered look with real visual depth",
+    category: "",
+    date: "Oct 27, 2026",
+    publishedAt: "2026-10-27",
+    author: "Sevenshadesepoxy",
+    authorRole: "Flooring Specialists",
+    image: "/images/metallic-epoxy-coating-what-is-and-best-for-every-floor.png",
+    imageAlt: "Metallic Epoxy Coating for A Unique Finish for Every Floor",
+    metaDescription: "Metallic epoxy flooring is a complete resin-floor system decorated with light-reflecting pigment that produces a lustrous, layered look with real visual depth",
+    metaTitle: "Metallic Epoxy Coating for A Unique Finish for Every Floor",
+    content: 
+    `
+    <p>The floor defines the room's tone, especially when it's well designed. A flat, uniform-colour floor loses its luster, but metallic epoxy coating creates shifting patterns that can incorporate polished stone, drifting clouds, or flowing water.</p>
+    <p>But choosing an appearance is just half the decision. Concrete condition, traffic, and the protective finish are crucial to determine whether it will be practical.</p>
+    <p>Here is what to know before choosing it with your epoxy coating experts.</p>
+
+    <h2>What Is Metallic Epoxy Flooring?</h2>
+    <p>Rather than a floor with a repeated or single pattern with a single material,</p>
+    <p><b>Metallic epoxy flooring</b> is a complete resin-floor system decorated with light-reflecting pigments. Once metallic epoxy resin is spread and rolled, it produces a lustrous, layered look with real visual depth. The results also look like polished marble or liquid metal underfoot.</p>
+    <p>In addition, metallic epoxy flooring is sealed, easy to clean, and resistant to stains and abrasion. But the installers can only guide the effect; an exact copy of a photograph is not possible.</p>
+
+    <h3>Metallic Epoxy Is Made Of</h3>
+    <p>A metallic epoxy floor is a mixture of several components. But the most important are the <b>metallic pigments</b> that create the reflective, dimensional appearance.</p>
+    <p>It combines with a compatible curing agent(resin and a compatible hardener) to create the cured coating. Then A contrasting or complementary base colour can be added for depth and visual effects.</p>
+    <p>At the end, a topcoat is applied for extra protection against wear, staining, and everyday traffic.</p>
+
+    <h3>Metallic Epoxy Is Best For</h3>
+    <p>Metallic epoxy makes sense for the floor, which is the centrepiece of the space. Whether it is a showpiece garage, basement, hobby room, showroom, reception area, or any interior space where appearance matters.</p>
+    <p><b>Residential Spaces:</b></p>
+    <ul>
+    <li>Basements</li>
+    <li>Living areas</li>
+    <li>Kitchens</li>
+    <li>Home offices</li>
+    <li>Garages</li>
+    <li>Entryways</li>
+    <li>Featured rooms</li>
+    </ul>
+
+    <p><b>Commercial Space:</b></p>
+    <ul>
+    <li>Retail stores</li>
+    <li>Showrooms</li>
+    <li>Collection Display</li>
+    <li>Offices</li>
+    <li>Restaurants</li>
+    <li>Boutiques</li>
+    <li>Studios</li>
+    <li>Hospitality</li>
+    </ul>
+
+    <p>Metallic epoxy is not automatically suitable everywhere. The setting still matters.</p>
+
+    <h3>How Is It Different From Standard Epoxy?</h3>
+    <p>Metallic and standard epoxy can share similar base chemistry. The main difference is the <b>decorative effect and the way it is applied</b>, not an automatic increase in strength.</p>
+
+    <div class="overflow-x-auto">
+      <table>
+        <thead>
+          <tr>
+            <th>Consideration</th>
+            <th>Metallic epoxy</th>
+            <th>Solid-colour epoxy</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Appearance</td>
+            <td>Flowing, reflective, varied pattern</td>
+            <td>More uniform colour</td>
+          </tr>
+          <tr>
+            <td>Application</td>
+            <td>Requires control of pigment movement</td>
+            <td>Generally simpler visual finish</td>
+          </tr>
+          <tr>
+            <td>Typical cost</td>
+            <td>Often higher</td>
+            <td>Often lower</td>
+          </tr>
+          <tr>
+            <td>Repairs</td>
+            <td>Matching patterns can be difficult</td>
+            <td>Colour matching is often simpler</td>
+          </tr>
+          <tr>
+            <td>Performance</td>
+            <td>Depends on the complete system</td>
+            <td>Depends on the complete system</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Conclusion</h2>
+    <p>Metallic epoxy works well to improve the look of a space rather than simply cover concrete. What space? Whether it's a hobby room, an entrance, or commercial interiors. But the coating system matches the traffic, substrate, and maintenance needs with appearance. </p>
+    <p>For a Surrey project, ask for an assessment of the existing concrete, proposed coating layers, traction options and return-to-use schedule.</p>
+    <p>Seven Shades can discuss <a href="${BASE_URL}/services/metallic-epoxy">metallic epoxy flooring in Surrey</a> and provide a project-specific estimate before you make a decision.</p>
+    `,
+    keyTakeaways: [],
+    faqs: [],
+  },
 ];
 
 export function getBlogPostBySlug(slug: string): BlogPost | undefined {
