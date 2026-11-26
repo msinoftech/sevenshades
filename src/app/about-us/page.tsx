@@ -316,7 +316,7 @@ export default function AboutUsPage() {
             {/* Right content */}
             <div className="lg:col-span-6 xl:col-span-5 lg:pl-4 xl:pl-8">            
               <Heading
-                tag="h2"
+                tag="h1"
                 size="section"
                 tone="dark"
                 eyebrow="OUR STORY"

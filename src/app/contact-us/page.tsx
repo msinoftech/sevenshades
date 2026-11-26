@@ -63,7 +63,7 @@ export default function ContactUsPage() {
           <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2">
             <div className="space-y-4">
               <Heading
-                tag="h2"
+                tag="h1"
                 size="section"
                 tone="dark"
                 eyebrow="GET IN TOUCH"
