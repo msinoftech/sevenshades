@@ -6,7 +6,6 @@ import CallToAction from "@/components/CallToAction";
 import Heading from "@/components/Heading";
 import PageHeader from "@/components/PageHeader";
 import Pagination from "@/components/Pagination";
-import { connection } from "next/server";
 import { BASE_URL } from "@/lib/config";
 import { blogPosts } from "@/lib/blog";
 
@@ -53,18 +52,11 @@ type BlogPageProps = {
 
 export default async function BlogPage({ searchParams }: BlogPageProps) {
   const { page: pageParam } = await searchParams;
-  await connection();
 
-  const featuredIndex = blogPosts.length
-    ? Math.floor(Math.random() * blogPosts.length)
-    : 0;
-  const featured = blogPosts[featuredIndex];
-  const rest = blogPosts
-    .filter((_, index) => index !== featuredIndex)
-    .sort(
-      (a, b) =>
-        new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
-    );
+  const [latest, ...rest] = [...blogPosts].sort(
+    (a, b) =>
+      new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
+  );
   const totalPages = Math.max(1, Math.ceil(rest.length / POSTS_PER_PAGE));
   const requestedPage = Number(pageParam);
   const currentPage = Number.isFinite(requestedPage)
@@ -105,43 +97,37 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
                 tag="h2"
                 size="section"
                 tone="dark"
-                eyebrow="LATEST ARTICLES"
+                eyebrow="ARTICLES"
                 title={<>Learn Before You <span className="text-[var(--brand-color)]">Install.</span></>}
                 description="Real guidance from the crews who prep and pour these systems every day."
               />
             </div>
           </div>
 
-          {/* Featured spotlight */}
-          {featured ? (
+          {/* Latest post spotlight */}
+          {latest ? (
             <div className="mt-10 sm:mt-12">
-              <Link
-                href={`/blog/${featured.slug}`}
-                className="group grid grid-cols-1 overflow-hidden rounded-3xl bg-white shadow-sm transition-shadow duration-300 hover:shadow-xl lg:grid-cols-2"
-              >
+              <Link href={`/blog/${latest.slug}`} className="group grid grid-cols-1 overflow-hidden rounded-3xl bg-white shadow-sm transition-shadow duration-300 hover:shadow-xl lg:grid-cols-2">
                 <div className="relative aspect-[16/10] overflow-hidden lg:aspect-auto lg:min-h-[420px]">
                   <Image
-                    src={featured.image}
-                    alt={featured.imageAlt}
+                    src={latest.image}
+                    alt={latest.imageAlt}
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
-                  <span className="absolute left-5 top-5 inline-flex items-center rounded-full bg-white px-3 py-1 text-xs font-bold text-[var(--brand-color)] uppercase shadow-sm">
-                    Featured
-                  </span>
+                  <span className="absolute left-5 top-5 inline-flex items-center rounded-full bg-white px-3 py-1 text-xs font-bold text-[var(--brand-color)] uppercase shadow-sm">Latest</span>
                 </div>
 
                 <div className="flex flex-col justify-center p-7 sm:p-9 lg:p-10 space-y-2">
                   <div className="flex items-center gap-2 text-xs font-medium text-[var(--black)]/50">
-                    <span>{featured.category}</span>
+                    <span>{latest.category}</span>
                     <span aria-hidden="true">·</span>
-                    <span>{featured.date}</span>
-                    <span aria-hidden="true">·</span>
+                    <span>{latest.date}</span>
                   </div>
-                  <h3 className="text-2xl font-bold text-[var(--black)] transition-colors duration-300 group-hover:text-[var(--brand-color)]">{featured.title}</h3>
-                  <p>{featured.excerpt}</p>
+                  <h3 className="text-2xl font-bold text-[var(--black)] transition-colors duration-300 group-hover:text-[var(--brand-color)]">{latest.title}</h3>
+                  <p>{latest.excerpt}</p>
                   <div className="mt-4 flex items-center gap-2 text-sm font-semibold text-[var(--brand-color)]">
                     Read Article
                     <span className="inline-flex size-8 items-center justify-center rounded-full bg-[var(--brand-color)]/10 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:bg-[var(--brand-color)] group-hover:text-white">

@@ -314,7 +314,7 @@ export const blogPosts: BlogPost[] = [
     slug: "coating-system-for-your-garage-floor",
     title: "What Is the Right Coating System for Your Garage Floor?",
     excerpt: "Concrete condition, usability, moisture, sunlight, winter season, traction, and time for curing , all matter to install a perfect coating system for your garage floor in Surrey.",
-    category: "",
+    category: "Epoxy Garage Floors",
     date: "Oct 02, 2026",
     publishedAt: "2026-10-02",
     author: "Sevenshadesepoxy",
@@ -498,7 +498,7 @@ export const blogPosts: BlogPost[] = [
     slug: "garage-floor-maintenance-guide",
     title: "How to Clean an Epoxy Garage Floor: A Simple Maintenance Guide",
     excerpt: "This guide explains how to clean and maintain your epoxy garage floor to keep it cleaner, brighter, and welcoming for years.",
-    category: "",
+    category: "Epoxy Garage Floors",
     date: "Oct 19, 2026",
     publishedAt: "2026-10-19",
     author: "Sevenshadesepoxy",
@@ -777,7 +777,7 @@ export const blogPosts: BlogPost[] = [
     slug: "metallic-epoxy-coating-what-is-and-best-for-every-floor",
     title: "Metallic Epoxy Coating: A Unique Finish for Every Floor",
     excerpt: "Metallic epoxy flooring is a complete resin-floor system decorated with light-reflecting pigment that produces a lustrous, layered look with real visual depth",
-    category: "",
+    category: "Metallic Epoxy Flooring",
     date: "Oct 27, 2026",
     publishedAt: "2026-10-27",
     author: "Sevenshadesepoxy",
@@ -877,6 +877,141 @@ export const blogPosts: BlogPost[] = [
     <p>Seven Shades can discuss <a href="${BASE_URL}/services/metallic-epoxy">metallic epoxy flooring in Surrey</a> and provide a project-specific estimate before you make a decision.</p>
     `,
     keyTakeaways: [],
+    faqs: [],
+  },
+  {
+    id: 7,
+    slug: "rubber-surfacing-canada-guide",
+    title: "The Ultimate Guide to Rubber Surfacing: Benefits, Drawbacks & Best Uses",
+    excerpt: "Explore rubber surfacing in Canada, including benefits, drawbacks, costs and best uses. Learn about patios, pool decks and play areas in Surrey, BC.",
+    category: "Rubber Surfacing",
+    date: "Nov 27, 2026",
+    publishedAt: "2026-11-27",
+    author: "Sevenshadesepoxy",
+    authorRole: "Flooring Specialists",
+    image: "/images/rubber-surfacing-canada-guide.webp",
+    imageAlt: "Rubber Surfacing Guide: Benefits, Drawbacks & Uses",
+    metaDescription: "Explore rubber surfacing in Canada, including benefits, drawbacks, costs and best uses. Learn about patios, pool decks and play areas in Surrey, BC.",
+    metaTitle: "Rubber Surfacing Guide: Benefits, Drawbacks & Uses",
+    content: 
+    `
+    <p>Weather makes it tough to choose the right outdoor surface, especially in Canada. The flooring needs to handle more than just foot traffic. Heavy rain, freezing temperatures, summer heat, and everyday use all take their toll.</p>
+    <p>If you want something different and want to improve these areas, rubber surfacing can be one of the best alternatives to concrete, asphalt, and traditional tiles.</p>
+    <p>Why? Because rubber surfacing offers comfort, grip, and design flexibility that matter in these areas. Whether it is a playground, backyard patio, or pool deck.</p>
+    <p>However, like any flooring material, it has advantages and limitations.</p>
+    <p>This guide helps you to understand how the material performs. Before investing in a new surface, it is worth knowing what it is.</p>
+
+    <h2>What Is Rubber Surfacing?</h2>
+    <p>A unique flooring system made of a mixture of rubber granules and a binding material.</p>
+    <p>Rubber surfacing is applied to a prepared surface, creating a textured surface that feels softer underfoot.</p>
+    <p>How is it installed? As the application allows, poured-in-place rubber is a popular option for outdoor spaces. That makes it easy to create a continuous finish around corners and curves with other design features. But it can also be installed as interlocking tiles or rubber rolls.</p>
+    <p>Rubber surfacing offers different colours and finish options for both residential and commercial properties, especially where water management matters.</p>
+    <p>Where rainy weather is common, rubber surfacing becomes the best choice for patios, pool decks, and other recreational spaces.</p>
+
+    <h2>Key Benefits of Rubber Surfacing</h2>
+
+    <h3>1. Comfortable and Cushioned</h3>
+    <p>What sets a rubber surface apart from others is its soft feel. You will forget the discomfort that you feel after spending several hours standing on concrete.</p>
+    <p>This softer feel makes it a practical choice for outdoor recreational areas, gyms and children's play spaces.</p>
+    <p>For playgrounds, a specialized rubber system can also provide impact protection when installed at the correct thickness.</p>
+
+    <h3>2. Improved Slip Resistance</h3>
+    <p>Rain is a regular concern for homeowners in Surrey and other parts of British Columbia.</p>
+    <p>Rubber surfacing offers a textured finish that can improve grip in wet conditions. This makes it worth considering for pool surrounds, patios, and walkways.</p>
+    <p>However, no outdoor surface is completely slip-proof. Snow, ice, dirt, and standing water still require proper maintenance.</p>
+
+    <h3>3. Changing Weather Challenges </h3>
+    <p>Another advantage is its suitability for the different challenges that an outdoor space poses in Canada.</p>
+    <p>Its versatility allows it to handle the temperature changes experienced throughout the year.</p>
+    <p>So it can be used on patios, pool surrounds, playgrounds, and certain walkways.</p>
+    <p>The quality of the rubber, binder, and underlying base all influence how well the installation performs over the long term.</p>
+
+    <h3>4. A Wide Choice of Colour and Design Options</h3>
+    <p>For spaces where overall appearance matters, too, rubber surfacing offers a wide range of colour options from natural earth tones to contemporary greys and brighter shades.</p>
+    <p>Owners can choose from different colours, blends, decorative patterns, and borders to match their outdoor space. Whether it's a patio, playground, or recreational area.</p>
+
+    <h3>5. Simple Maintenance</h3>
+    <p>Unlike loose gravel or wood chips, rubber surfaces are easy to maintain.</p>
+    <p>Just sweep as usual; removing debris and dirt can help maintain their appearance. Occasional washing helps keep the surface clean.</p>
+    <p>It needs less routine attention. Still, <a href="${BASE_URL}/services/rubber-surfacing">rubber surfacing installers</a>' cleaning recommendations and details are important.</p>
+
+    <h2>Drawbacks of Rubber Surfacing</h2>
+    <p>Although rubber surfacing offers several benefits. every space has its own characteristics that cannot be ignored anyway. Before making your choice, you need to understand its limitations</p>
+
+    <h3>1. Higher Installation Cost</h3>
+    <p>Rubber surfacing installation cost may be higher than other basic outdoor flooring options.</p>
+    <p>The final price can vary based on the installation area, surface condition, material selection and required thickness.</p>
+    <p>Skipping repairs and proper preparation might reduce installation costs initially, but it can prove costly later on and affect durability.</p>
+    <p>Although rubber surfacing offers several benefits, understanding its limitations is important</p>
+
+    <h3>2. Getting Surface Warm in Summer</h3>
+    <p>Rubber surfaces exposed to direct sunlight can absorb enough heat to make outdoor spaces uncomfortable for bare feet, particularly when darker colours are used.</p>
+    <p>Lighter colours and shaded spaces may help lessen surface temperatures.</p>
+    <p>For pool decks and children's play zones, it may be a matter of concern.</p>
+
+    <h3>3. Fading as well as Wear</h3>
+    <p>Direct sunlight, regular use, substantial foot traffic, and undisciplined cleaning g may affect the appearance over time.</p>
+    <p>Compromises in material quality and professional installation can also lead to cracking, loose sections, or uneven wear.</p>
+
+    <h3>4. Drainage System Still Matters</h3>
+    <p>Let's not assume the drainage problems solve themselves automatically. Once water passes through a rubber surfacing system's top layer,</p>
+    <p>A stable base is the foundation of suitable drainage. Installing rubber over damaged and cracked concrete can create problems later. If water collects beneath the surface.</p>
+
+    <h2>Where Does Rubber Surfacing Work Best?</h2>
+    <p>How the area will be used is the most important factor for the suitability of rubber surfacing. </p>
+
+    <h3>Pool Decks</h3>
+    <p>Pool areas need materials that can handle exposure to water. These areas frequently become wet.</p>
+    <p>Rubber surfacing offers a textured finish and a more comfortable walking surface with useful traction.</p>
+    <p>But ensure that the chosen rubber system is suitable for wet environments and is installed professionally.</p>
+
+    <h3>Patios and Outdoor Living Areas</h3>
+    <p>Your older patio can appear fresh and feel softer without replacing the concrete base.</p>
+    <p>Rubber surfacing provides different colour choices and decorative borders to complement outdoor furniture, garden features and seating areas. So homeowners can choose a finish that blends naturally with spaces.</p>
+
+    <h3>Playgrounds and Daycare Spaces</h3>
+    <p>Its cushioning properties make it well-suited for children's recreational spaces. However, these spaces require more than simply installing a soft surface. The system must be tested and specified for the equipment's fall height and meet applicable safety requirements.</p>
+
+    <h3>Balconies, Walkways and Outdoor Decks</h3>
+    <p>Certain rubber systems suit balconies and decks where a decorative, comfortable finish is preferred.</p>
+    <p>Confirm that the structure, waterproofing, and drainage are suitable for the system.</p>
+
+    <h3>Personal and Commercial Gyms</h3>
+    <p>Rubber flooring helps reduce some equipment noise, provides cushioning and creates a comfortable surface for regular exercise. So it is also a practical choice for home gyms and commercial fitness spaces.</p>
+    <p>However, choose carefully; different activities require different thicknesses and flooring products.</p>
+    <p>Such as, rubber tiles and rolls are commonly used in fitness spaces, while poured systems may suit other activity areas.</p>
+    <p>To explore available finishes and applications, visit <a href="${BASE_URL}/services/rubber-surfacing">Seven Shades Epoxy's rubber surfacing services</a>.</p>
+
+    <h2>How Much Does Rubber Surfacing Cost in Canada?</h2>
+    <p>Rubber surfacing prices vary based on the project and its requirements.</p>
+    <p><b>Include:</b></p>
+    <ul>
+    <li>Total area</li>
+    <li>Concrete surface condition</li>
+    <li>Rubber quality, colour and thickness</li>
+    <li>Drainage and preparation requirements</li>
+    <li>Labour and site accessibility</li>
+    </ul>
+
+    <p>A small patio with extensive repairs may cost more per square foot than a large, straightforward installation.</p>
+    <p>For accurate pricing, request a written estimate that clearly explains the materials, preparation work and installation requirements.</p>
+
+    <h2>Is Rubber Surfacing Worth the Investment?</h2>
+    <p>Yes, absolutely. Rubber surfacing can be a worthwhile choice, particularly for patios, pool decks and recreational areas in Canada.</p>
+    <p>Especially for those owners who are looking for a comfortable, attractive, and practical flooring option.</p>
+    <p>At the same time, installation costs, surface temperatures, drainage requirements and long-term maintenance deserve careful consideration.</p>
+    <p>If you have any questions about rubber surfacing, feel free to <a href="${BASE_URL}/contact-us">contact Seven Shades Epoxy and request an estimate</a>.</p>
+    `,
+    keyTakeaways: [
+      "A unique flooring system made of a mixture of rubber granules and a binding material.",
+      "Comfortable, cushioned, and Slip-Resistant",
+      "Best suited to different Weather challenges for outdoor spaces",
+      "A Wide Choice of Colour and Design Options, simple maintenance",
+      "May have a higher installation cost",
+      "Exposed to direct sunlight, getting feel warm under foothills",
+      "Fear of fading as well as wear due to direct sunlight and improper drainage system",
+      "Best suited to Pool Decks, Patios, Playgrounds, Daycare Spaces, and fitness spaces."
+    ],
     faqs: [],
   },
 ];
