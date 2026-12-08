@@ -3,6 +3,7 @@ import Link from "next/link";
 import Heading from "@/components/Heading";
 import FlooringQuoteForm from "@/components/FlooringQuoteForm";
 import { BASE_URL, contactInfo } from "@/lib/config";
+import LocationSection from "@/components/LocationSection";
 
 const { phone, secondaryPhone, address, email, hours, weekends, DEFAULT_IMAGE } = contactInfo;
 const phoneHref = `tel:${phone.replace(/[^+\d]/g, "")}`;
@@ -164,6 +165,11 @@ export default function ContactUsPage() {
           </ul>
         </div>
       </section>
+
+      {/* Location map */}
+      <LocationSection
+        mapUrl="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2611.6907905825565!2d-122.7375728066328!3d49.11151438068767!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5485d93801cc2e2f%3A0xb2f3ccaaa088c4c7!2sSeven%20Shades%20Epoxy%20Coating%20Ltd.!5e0!3m2!1sen!2sin!4v1796728829461!5m2!1sen!2sin"
+      />
     </>
   );
 }
