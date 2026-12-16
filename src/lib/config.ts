@@ -7,7 +7,7 @@ export const contactInfo = {
     phone: "+1-604-551-4061",
     secondaryPhone: "+1-778-957-4061",
     email: "sevenshadesepoxy@gmail.com",
-    address: "23-17528 60 Avenue, Surrey, BC, Canada, V3S 1T8",
+    address: "17528 60 Ave #23, Surrey, BC V3S 1T8, Canada",
     hours: "Mon - Fri: 9AM - 7PM",
     weekends: "Sat: 10AM - 4PM",
     DEFAULT_IMAGE: "/images/hero-epoxy-floor-1.2.1.webp",

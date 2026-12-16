@@ -49,7 +49,7 @@ export const blogPosts: BlogPost[] = [
     date: "Jul 22, 2026",
     publishedAt: "2026-07-22",
     author: "Sevenshadesepoxy",
-    authorRole: "Flooring Specialists",
+    authorRole: "Specialists",
     image: "/images/guide-on-epoxy-flooring.webp",
     imageAlt: "A Complete Guide on Epoxy Flooring",
     metaDescription: "A successful epoxy floor therefore depends on more than resin quality. Concrete condition, preparation, coating thickness, and curing conditions all affect performance.",
@@ -109,7 +109,7 @@ export const blogPosts: BlogPost[] = [
     date: "Aug 20, 2026",
     publishedAt: "2026-08-20",
     author: "Sevenshadesepoxy",
-    authorRole: "Flooring Specialists",
+    authorRole: "Specialists",
     image: "/images/tips-to-maintain-an-epoxy-floor-so-it-lasts.webp",
     imageAlt: "Tips to Maintain an Epoxy Floor for Long-Lasting",
     metaDescription: "Practical tips to maintain an epoxy floor that prevent scratches, remove stains, clean safely, and keep your floor looking good for years.",
@@ -189,7 +189,7 @@ export const blogPosts: BlogPost[] = [
     date: "Sep 25, 2026",
     publishedAt: "2026-09-25",
     author: "Sevenshadesepoxy",
-    authorRole: "Flooring Specialists",
+    authorRole: "Specialists",
     image: "/images/epoxy-installation-process.webp",
     imageAlt: "A Complete Epoxy Installation Process: Step-by-Step Guide",
     metaDescription: "Guide for the epoxy installation process from concrete Preparation to curing, with practical steps",
@@ -318,7 +318,7 @@ export const blogPosts: BlogPost[] = [
     date: "Oct 02, 2026",
     publishedAt: "2026-10-02",
     author: "Sevenshadesepoxy",
-    authorRole: "Flooring Specialists",
+    authorRole: "Specialists",
     image: "/images/coating-system-for-your-garage-floor.webp",
     imageAlt: "Guide On Garage Floor Coating Systems: Which Is Right?",
     metaDescription: "What matters the most to choose a perfect coating system for your garage floor;concrete condition, usability, moisture, sunlight, winter season, traction, and time for curing.",
@@ -502,7 +502,7 @@ export const blogPosts: BlogPost[] = [
     date: "Oct 19, 2026",
     publishedAt: "2026-10-19",
     author: "Sevenshadesepoxy",
-    authorRole: "Flooring Specialists",
+    authorRole: "Specialists",
     image: "/images/garage-floor-maintenance-guide.webp",
     imageAlt: "An Epoxy Garage Floor Maintenance Guide for Long-Lasting",
     metaDescription: "This guide explains how to clean and maintain your epoxy garage floor to keep it cleaner, brighter, and welcoming for years.",
@@ -781,7 +781,7 @@ export const blogPosts: BlogPost[] = [
     date: "Oct 27, 2026",
     publishedAt: "2026-10-27",
     author: "Sevenshadesepoxy",
-    authorRole: "Flooring Specialists",
+    authorRole: "Specialists",
     image: "/images/metallic-epoxy-coating-what-is-and-best-for-every-floor.png",
     imageAlt: "Metallic Epoxy Coating for A Unique Finish for Every Floor",
     metaDescription: "Metallic epoxy flooring is a complete resin-floor system decorated with light-reflecting pigment that produces a lustrous, layered look with real visual depth",
@@ -888,7 +888,7 @@ export const blogPosts: BlogPost[] = [
     date: "Nov 27, 2026",
     publishedAt: "2026-11-27",
     author: "Sevenshadesepoxy",
-    authorRole: "Flooring Specialists",
+    authorRole: "Specialists",
     image: "/images/rubber-surfacing-canada-guide.webp",
     imageAlt: "Rubber Surfacing Guide: Benefits, Drawbacks & Uses",
     metaDescription: "Explore rubber surfacing in Canada, including benefits, drawbacks, costs and best uses. Learn about patios, pool decks and play areas in Surrey, BC.",
@@ -1012,6 +1012,117 @@ export const blogPosts: BlogPost[] = [
       "Fear of fading as well as wear due to direct sunlight and improper drainage system",
       "Best suited to Pool Decks, Patios, Playgrounds, Daycare Spaces, and fitness spaces."
     ],
+    faqs: [],
+  },
+  {
+    id: 8,
+    slug: "types-of-flooring",
+    title: "Different Types of Flooring: A Practical Guide for Canadian Homes",
+    excerpt: "Compare flooring types for Canadian homes and businesses. Learn where epoxy, concrete, vinyl, tile and wood work best, with practical advice for Surrey, BC.",
+    category: "Flooring Types",
+    date: "Dec 16, 2026",
+    publishedAt: "2026-12-16",
+    author: "Sevenshadesepoxy",
+    authorRole: "Specialists",
+    image: "/images/types-of-flooring.webp",
+    imageAlt: "Types of Flooring",
+    metaDescription: "Compare flooring types for Canadian homes and businesses. Learn where epoxy, concrete, vinyl, tile and wood work best, with practical advice for Surrey, BC.",
+    metaTitle: "Types of Flooring: A Practical Guide for Canadian Homes",
+    content: 
+    `
+    <p>Which flooring fits you best depends on how you use the space. For example, a bedroom needs comfort, while a garage needs a surface suited to vehicles and spills. A basement needs careful attention to moisture.</p>
+    <p>Depending on the function of the area, the flooring material needs to be able to bear the weight as well as manage moisture.</p>
+    <p>Common flooring types include concrete, epoxy, tile, hardwood, engineered wood, laminate, vinyl, natural stone, carpet and rubber. Each type of flooring has advantages, but none is right for every room. Each one has its own material, durability, maintenance and installation requirements.</p>
+    <p>For homeowners and businesses, start with practical questions. Will the floor face wet footwear? Does the room sit below ground? How much cleaning and upkeep are you comfortable with? This information details popular flooring.  Give the real answer to your <a href="${BASE_URL}">epoxy floor contractor</a>. This guide focuses on concrete and epoxy.</p>
+
+    <h2>What Are the Main Types of Flooring?</h2>
+    <p>Flooring includes both standalone materials and systems applied over an existing surface. So, hardwood planks are a material. Similarly, epoxy flooring combines resin and hardener to create a coating over a concrete surface or a prepared base. Finishes are different again.</p>
+    <p><strong>Flooring types largely fall into four groups:</strong></p>
+    <ul>
+    <li><strong>Material</strong> – e.g. wood, clay tile or vinyl.</li>
+    <li><strong>Construction</strong> – for example, a resin-based overlay on concrete.</li>
+    <li><strong>Surface treatment</strong> – for instance, polished or stained concrete.</li>
+    <li><strong>Design</strong> – including colour and/or design features.</li>
+    </ul>
+    <p>Metallic describes an epoxy design, while polishing changes the surface of concrete. Some terms like these only describe appearance or treatment, rather than entirely separate flooring materials.</p>
+
+    <h3>Concrete Flooring</h3>
+    <p>Concrete is a mix of cement, sand, and stone, and it's often already in place beneath other flooring in Canadian garages, basements, and commercial properties.</p>
+    <p>Concrete can be supplied in its raw form or sealed, coloured, and/or polished.</p>
+    <p>Being robust, concrete can serve as both the structural slab and the finished floor in a wide range of settings. Concrete feels hard and chilly underfoot.</p>
+    <p>Moisture content and joint detail of the concrete will also influence the suitability of various treatments.</p>
+    
+    <h3>Epoxy Flooring</h3>
+    <p>Epoxy is not a material but a construction comprising a resin and hardener. This is applied to a pre-treated surface (often concrete).</p>
+    <p>Then Installers apply a final coating such as polyurethane or polyaspartic over a solid, seamless surface.</p>
+    <p>Epoxy creates a continuous coating over prepared concrete, which determines the flooring performance.</p>
+    <p>Preparation matters as much as appearance. The concrete needs to be sound, clean and prepared.  It is a must to strip off previous sealants and create a suitable bonding surface.</p>
+    <p>Moisture testing also helps determine whether the slab needs treatment before installation. Otherwise, blisters may form on the top layer, making it appear as though the floor is coming loose.</p>
+    <p>It is commonly suited for garages, workshops and commercial spaces. Depending on the system, choice and budget, the finish may include solid colour, decorative flakes or metallic effects.</p>
+    <p>If you’re comparing <a href="${BASE_URL}/services/garage-floors">epoxy garage floor options</a>, ask about surface preparation, traction, topcoats and return-to-use instructions.</p>
+
+    <h3>Ceramic and Porcelain Tile</h3>
+    <p>Tiles are created from fired clay or other substances. Ceramic and porcelain are the two most common.</p>
+    <p>Generally, porcelain is denser. It is used for wet and high-traffic areas.</p>
+    <p>Tile is a practical choice for kitchens, bathrooms and entrances. It handles everyday cleaning well and offers plenty of colours, sizes and textures.</p>
+    <p>Some finishes can become slippery when wet, so check suitability for your space rather than appearance alone. Grout also needs cleaning to keep the floor looking tidy.</p>
+
+    <h3>Solid Hardwood</h3>
+    <p>Hardwood is made from wood throughout the plank and is solid in construction.</p>
+    <p>Solid hardwood is generally not recommended below ground. It suits living rooms, bedrooms and indoor spaces where the humidity stays controlled. Because wood responds to changes in moisture, it will expand and contract.</p>
+
+    <h3>Engineered Wood</h3>
+    <p>Engineered wood has a real wood surface bonded to a layered core. It produces a natural wood design, similar to hardwood.</p>
+    <p>Engineered wood is more stable and handles humidity changes better than solid hardwood.</p>
+    <p>Some engineered wood can even be installed over a concrete surface using an approved method by the product manufacturer.</p>
+    <p>The thickness of the wood surface also affects whether, and how often, the floor can be refinished.</p>
+
+    <h3>Laminate Flooring</h3>
+    <p>Laminate comprises a fibreboard base, a design overlay and a clear outer layer. The wood or stone design is photographic in nature and so is not natural.</p>
+    <p>It offers a wood-look finish and is often a more affordable option for bedrooms, living areas and rentals.</p>
+    <p>The standard laminate can become swollen at joints and around the edges if exposed to water. However, some newer products have improved resistance. </p>
+    <p>Know the product’s abrasion resistance and moisture management advice,  especially before choosing it for a basement.</p>
+
+    <h3>Vinyl Flooring</h3>
+    <p>Vinyl flooring encompasses luxury vinyl plank (LVP), luxury vinyl tile (LVT) and vinyl sheet. Plank and tile formats can reproduce the appearance of wood or stone.</p>
+    <p>Most vinyl flooring is water-repellent and is also pleasant to stand on. Again, there is variation in water-repellency between products. As with other flooring,  installation method, joints and subfloors are important.</p>
+    <p>Make sure to check the product’s approved uses and concrete installation requirements.</p>
+
+    <h3>Other flooring: Natural Stone, Carpet and Rubber</h3>
+    <p>Natural stone (for instance, slate, granite and marble) offers a unique design. Some stones are porous and need sealing to help resist stains.</p>
+    <p>Carpet adds warmth, softness and sound absorption, an ideal choice for bedrooms. However, it is less effective than hard flooring at preventing the accumulation of dirt and moisture, and therefore requires regular vacuuming and maintenance.</p>
+    <p>Rubber is frequently used in gyms, workshops and sometimes garages. It is shock-absorbent and provides good anti-slip properties.</p>
+
+    <h2>Which Flooring Works Best in Each Space?</h2>
+    <p>Initially consider the function of the area – for example, a bedroom, garage or warehouse will have differing floor requirements. Then consider regular footfall, moisture, likely wear, maintenance, budget as well as design.</p>
+    <p>In Surrey, people tend to walk in with damp footwear during the wet season.  Again, these will differ in terms of their moisture levels. Consider whether to select a flooring material which either manages or responds to moisture (for example, epoxy and wood, respectively) after assessing the concrete base.</p>
+
+    <h3>Use these common matches as a starting point, then check the specific product:</h3>
+    <ul>
+    <li>Living rooms and bedrooms: Hardwood, engineered wood, laminate, vinyl or carpet.</li>
+    <li>Kitchens and bathrooms: Suitable tile or vinyl products.</li>
+    <li>Basements: Approved vinyl, tile or engineered wood, with moisture conditions addressed first.</li>
+    <li>Garages: A concrete coating system selected for the slab and intended use.</li>
+    <li>Home gyms: Rubber where cushioning is a priority.</li>
+    <li>Retail and workspaces: Flooring selected for traffic, cleaning and operational demands.</li>
+    </ul>
+
+    <p>For business premises, compare <a href="${BASE_URL}/services/commercial">commercial epoxy flooring options</a> against your actual cleaning routine and daily activities.</p>
+
+    <h2>How to Choose Flooring in Surrey, BC</h2>
+    <h3>Check Moisture Before Choosing a Finish</h3>
+    <p>A floor that looks dry may still need moisture testing. For concrete coatings, follow the manufacturer’s testing and preparation requirements. Don’t rely on appearance alone.</p>
+    <p>Don’t keep your installer in the dark about leaks, damp patches or previous flooring failures. That information helps them assess the base before recommending a product.</p>
+
+    <h3>Compare the Whole Project Cost</h3>
+    <p>Ask for a detailed quote covering materials, removal, repairs, preparation, installation and any finishing work.</p>
+    <p>Compare the same across quotes. A lower price is not justifiable until you know which preparation steps or materials it includes.</p>
+
+    <h2>Choose for Everyday Use, Not Just Appearance</h2>
+    <p>Start with moisture, traffic and comfort. Then compare colours and finishes within the flooring types that suit your space.</p>
+    <p>If you’re planning a coating for concrete, <a href="${BASE_URL}/contact-us">contact Seven Shades Epoxy</a> to discuss the room, slab condition and intended use. Each piece of details helps  you in a better starting than choosing from a sample alone.</p>
+    `,
+    keyTakeaways: [],
     faqs: [],
   },
 ];

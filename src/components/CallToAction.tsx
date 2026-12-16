@@ -28,43 +28,6 @@ const DEFAULT_TITLE = (
   </>
 );
 
-function CalendarIcon() {
-  return (
-    <span className="hidden size-10 shrink-0 items-center justify-center rounded-full border border-white/80 bg-white/30 text-white transition-transform duration-300 group-hover:scale-105 sm:inline-flex sm:size-11">
-      <svg
-      width="16"
-      height="16"
-      viewBox="0 0 24 24"
-      fill="none"
-      aria-hidden="true"
-    >
-      <rect
-        x="3.5"
-        y="5"
-        width="17"
-        height="15.5"
-        rx="2"
-        stroke="currentColor"
-        strokeWidth="1.7"
-      />
-      <path
-        d="M3.5 10h17M8 3.5V7M16 3.5V7"
-        stroke="currentColor"
-        strokeWidth="1.7"
-        strokeLinecap="round"
-      />
-      <path
-        d="m10 15 1.5 1.5L14.5 13"
-        stroke="currentColor"
-        strokeWidth="1.7"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
-    </span>
-  );
-}
-
 function CheckIcon() {
   return (
     <svg
@@ -92,9 +55,7 @@ export default function CallToAction({
   imageAlt = "free quote epoxy floor installation",
   perks = CTA_PERKS,
   primaryLabel = "Get Free Quote",
-  primaryHref = "/contact-us",
-  secondaryLabel = "Schedule Consultation",
-  secondaryHref = "/contact-us",
+  primaryHref = "/contact-us",  
 }: CallToActionProps = {}) {
   return (
     <section className="bg-gray-50 py-14 sm:py-16">
@@ -119,13 +80,6 @@ export default function CallToAction({
 
               <div className="mt-6 flex flex-wrap items-center gap-3 sm:gap-4">
                 <Button href={primaryHref} className="max-[450px]:w-full">{primaryLabel}</Button>
-                <Link
-                  href={secondaryHref}
-                  className="group inline-flex items-center justify-center gap-0 rounded-xl border border-white/75 bg-transparent py-3 pr-6 pl-6 font-medium text-sm text-white transition-colors hover:border-white hover:bg-white/10 max-[450px]:w-full sm:justify-between sm:gap-2.5 sm:rounded-full sm:pr-1.5 sm:pl-7 sm:py-1.5"
-                >
-                  {secondaryLabel}
-                  <CalendarIcon />
-                </Link>
               </div>
             </div>
 
