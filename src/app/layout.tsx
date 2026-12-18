@@ -59,6 +59,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${roboto.variable} h-full antialiased`}>
       <head>
+        <meta name="business-profile-verification" content="ZqexuYQkHn1Wyo9bQkwRruOMPoMwbe8zOze3mY8qrQo" />
          {/* Google Tag Manager */}
          <Script id="google-tag-manager" strategy="beforeInteractive">
           {`
